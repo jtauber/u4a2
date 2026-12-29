@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="format-detection" content="telephone=no">
+    <title>Display Player Stats | U4A2</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body class="base">
+    <aside>
+      <hgroup>
+        <h2><a href="/">
+          <div class="site-title">U4A2</div>
+          <div class="site-subtitle">Ultima IV for Apple ][</div>
+        </a></h2>
+      </hgroup>
+
+      <nav id="nav-tree">
+        
+          
+            <a href="/" class="nav-item">Home</a>
+          
+        
+          
+            <details open>
+              <summary><a href="/DISK_01/">DISK 1</a></summary>
+              <div class="nav-children">
+                
+                  
+                    <a href="/DISK_01/ANIM/" class="nav-item">ANIM</a>
+                  
+                
+                  
+                    <a href="/DISK_01/BGND/" class="nav-item">BGND</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_01/BOOT/">BOOT</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/BOOT/full_listing/" class="nav-item">BOOT full listing</a>
+                        
+                          <a href="/DISK_01/BOOT/01_BOOT_609D/" class="nav-item">Animate "Lord British" Signature</a>
+                        
+                          <a href="/DISK_01/BOOT/01_BOOT_6246/" class="nav-item">Wait For Specified Amount Unless There's Been A Keypress</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_01/DISK/" class="nav-item">DISK</a>
+                  
+                
+                  
+                    <a href="/DISK_01/HTXT/" class="nav-item">HTXT</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_01/INIT/">INIT</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/INIT/full_listing/" class="nav-item">INIT full listing</a>
+                        
+                          <a href="/DISK_01/INIT/01_INIT_416C/" class="nav-item">Print Following Null-Terminated String</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_01/NEWGAME/">NEWGAME</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/NEWGAME/full_listing/" class="nav-item">NEWGAME full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_01/NRST/" class="nav-item">NRST</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_01/SEL/">SEL</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/SEL/full_listing/" class="nav-item">SEL full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_01/SHP_/" class="nav-item">SHP_</a>
+                  
+                
+                  
+                    <details open>
+                      <summary><a href="/DISK_01/SUBS/">SUBS</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/SUBS/full_listing/" class="nav-item">SUBS full listing</a>
+                        
+                          <a href="/DISK_01/SUBS/01_SUBS_0842/" class="nav-item">Request Disk Switch</a>
+                        
+                          <a href="/DISK_01/SUBS/01_SUBS_0845/" class="nav-item active">Display Player Stats</a>
+                        
+                          <a href="/DISK_01/SUBS/01_SUBS_0872/" class="nav-item">Display Direction Faced and Level in Dungeon</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_01/TBLS/" class="nav-item">TBLS</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_01/ULT4/">ULT4</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/ULT4/full_listing/" class="nav-item">ULT4 full listing</a>
+                        
+                          <a href="/DISK_01/ULT4/01_ULT4_6FB0/" class="nav-item">Combat</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+              </div>
+            </details>
+          
+        
+          
+            <details>
+              <summary><a href="/DISK_02/">DISK 2</a></summary>
+              <div class="nav-children">
+                
+                  
+                    <a href="/DISK_02/CAMP/" class="nav-item">CAMP</a>
+                  
+                
+                  
+                    <a href="/DISK_02/CON_/" class="nav-item">CON_</a>
+                  
+                
+                  
+                    <a href="/DISK_02/DISK/" class="nav-item">DISK</a>
+                  
+                
+                  
+                    <a href="/DISK_02/HELP/" class="nav-item">HELP</a>
+                  
+                
+                  
+                    <a href="/DISK_02/HOLE/" class="nav-item">HOLE</a>
+                  
+                
+                  
+                    <a href="/DISK_02/LIST/" class="nav-item">LIST</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_02/LORD/">LORD</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_02/LORD/full_listing/" class="nav-item">LORD full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_02/MIX/" class="nav-item">MIX</a>
+                  
+                
+                  
+                    <a href="/DISK_02/MUSB/" class="nav-item">MUSB</a>
+                  
+                
+                  
+                    <a href="/DISK_02/MUSO/" class="nav-item">MUSO</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_02/PRTY/">PRTY</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_02/PRTY/full_listing/" class="nav-item">PRTY full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_02/ROST/">ROST</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_02/ROST/full_listing/" class="nav-item">ROST full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_02/SAVE/">SAVE</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_02/SAVE/full_listing/" class="nav-item">SAVE full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_02/SEAR/" class="nav-item">SEAR</a>
+                  
+                
+                  
+                    <a href="/DISK_02/SHRI/" class="nav-item">SHRI</a>
+                  
+                
+                  
+                    <a href="/DISK_02/SHRN/" class="nav-item">SHRN</a>
+                  
+                
+                  
+                    <a href="/DISK_02/TLST/" class="nav-item">TLST</a>
+                  
+                
+                  
+                    <a href="/DISK_02/TMAP/" class="nav-item">TMAP</a>
+                  
+                
+                  
+                    <a href="/DISK_02/USE/" class="nav-item">USE</a>
+                  
+                
+              </div>
+            </details>
+          
+        
+          
+            <a href="/DISK_03/" class="nav-item">DISK 3</a>
+          
+        
+          
+            <a href="/DISK_04/" class="nav-item">DISK 4</a>
+          
+        
+          
+            <a href="/zeropage/" class="nav-item">Zero Page Notes</a>
+          
+        
+      </nav>
+
+      <div class="search-box">
+        <input type="text" id="search" placeholder="Search… ( / )" autocomplete="off">
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+    </aside>
+    <main>
+      
+        <nav class="breadcrumbs">
+          
+            
+              <a href="/DISK_01/">DISK 1</a> &gt;
+            
+          
+            
+              <a href="/DISK_01/SUBS/">SUBS</a> &gt;
+            
+          
+            
+              <span>Display Player Stats</span>
+            
+          
+        </nav>
+      
+      
+<article>
+  
+    <nav class="toc">
+      <h2>Table of contents</h2>
+      <div class="toc"><span class="toctitle">Table of contents</span><ul>
+<li><a href="#display-player-stats">Display Player Stats</a><ul>
+<li><a href="#table-of-contents">Table of contents</a></li>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#override-glyph-with-partial-ankh">Override % Glyph With Partial Ankh</a></li>
+<li><a href="#persist-current-cursor">Persist Current Cursor</a></li>
+<li><a href="#display-stats-for-particular-character">Display Stats for Particular Character</a></li>
+<li><a href="#display-overall-party-attributes">Display Overall Party Attributes</a><ul>
+<li><a href="#display-food">Display Food</a></li>
+<li><a href="#display">Display ???</a></li>
+<li><a href="#branch-for-gold-vs-ship">Branch For Gold vs Ship</a></li>
+<li><a href="#display-gold">Display Gold</a></li>
+<li><a href="#display-ship-strength">Display Ship Strength</a></li>
+</ul>
+</li>
+<li><a href="#other-sub-routines-used">Other Sub-Routines Used</a></li>
+<li><a href="#zero-page-locations-used">Zero Page Locations Used</a></li>
+<li><a href="#what-calls-this">What Calls This</a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+    </nav>
+  
+  <h1 id="display-player-stats">Display Player Stats<a class="headerlink" href="#display-player-stats" title="Permanent link">&para;</a></h1>
+<p>{: .no_toc }</p>
+<h2 id="table-of-contents">Table of contents<a class="headerlink" href="#table-of-contents" title="Permanent link">&para;</a></h2>
+<p>{: .no_toc .text-delta }</p>
+<ol>
+<li>TOC
+{:toc}</li>
+</ol>
+<h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
+<p>This displays the player stats in the UI.</p>
+<p>The vector call is to <strong>$0845</strong>.</p>
+<pre><code>0845  4C C3 10      JMP $10C3
+</code></pre>
+<p>But the actual routine is at <strong>$10C3</strong>.</p>
+<h2 id="override-glyph-with-partial-ankh">Override % Glyph With Partial Ankh<a class="headerlink" href="#override-glyph-with-partial-ankh" title="Permanent link">&para;</a></h2>
+<p>As best I can tell, this initial bit of code overrides rows of the <code>%</code> glyph (at character code <code>$25</code>) with rows of the ankh glyph (at character code <code>$2F</code>) based on whether there are character slots filled or not.</p>
+<p>We start by setting the <strong>$FE</strong>/<strong>$FF</strong> vector to point to game font.</p>
+<pre><code>10C3    A9 E4       LDA #$E4
+10C5    85 FF       STA $FF
+10C7    A9 00       LDA #$00
+10C9    85 FE       STA $FE
+</code></pre>
+<p>We Loop over the party slots with slot number in X, starting with 0.</p>
+<pre><code>10CB    A2 00       LDX #$00
+</code></pre>
+<p>Load the first char of the character's name and check if it's zero (i.e. there's no character in that slot)</p>
+<pre><code>10CD    BD 00 ED    LDA $ED00,X
+10D0    F0 04       BEQ $10D6
+</code></pre>
+<p>If there IS a character, set A = 0 anyway and go to $10DA</p>
+<pre><code>10D2    A9 00       LDA #$00
+10D4    F0 04       BEQ $10DA
+</code></pre>
+<p>But if there's no character, load <code>_FE[0x2F]</code>.</p>
+<pre><code>10D6    A0 2F       LDY #$2F
+10D8    B1 FE       LDA ($FE),Y
+</code></pre>
+<p>So at this point A = 0 if there is a character in slot X otherwise A = <code>_FE[0x2F]</code>.</p>
+<p>Store this A in <code>_FE[0x25]</code>.</p>
+<pre><code>10DA    A0 25       LDY #$25
+10DC    91 FE       STA ($FE),Y
+</code></pre>
+<p>Now add 0x80 to $FE (the next row of the glyphs).</p>
+<pre><code>10DE    18          CLC
+10DF    A5 FE       LDA $FE
+10E1    69 80       ADC #$80
+10E3    85 FE       STA $FE
+</code></pre>
+<p>Carry over to $FF if necessary.</p>
+<pre><code>10E5    90 02       BCC $10E9
+10E7    E6 FF       INC $FF
+</code></pre>
+<p>Now on to next party character (if we're not done with all 8 slots)</p>
+<pre><code>10E9    E8          INX
+10EA    E0 08       CPX #$08
+10EC    D0 DF       BNE $10CD
+</code></pre>
+<h2 id="persist-current-cursor">Persist Current Cursor<a class="headerlink" href="#persist-current-cursor" title="Permanent link">&para;</a></h2>
+<p>We call a routine to persist the current cursor. We'll restore it at the end.</p>
+<pre><code>10EE    20 63 12    JSR $1263
+</code></pre>
+<p>Push whatever was in <strong>$D4</strong> on to the stack so we can restore it later.</p>
+<pre><code>10F1    A5 D4       LDA $D4
+10F3    48          PHA
+</code></pre>
+<p>We're going to use <strong>$D4</strong> for the character number we're currently iterating over. <strong>$0F</strong> contains the party size so we'll start by setting <strong>$D4</strong> to that value and decrement to iterate over all characters in the party.</p>
+<pre><code>10F4    A5 0F       LDA $0F
+10F6    85 D4       STA $D4
+</code></pre>
+<h2 id="display-stats-for-particular-character">Display Stats for Particular Character<a class="headerlink" href="#display-stats-for-particular-character" title="Permanent link">&para;</a></h2>
+<p>Now we'll display the stats for the character in slot <strong>$D4</strong>.</p>
+<p><strong>$1002</strong> is a routine that sets <strong>$FE</strong>/<strong>$FF</strong> to the character data vector for the character in the slot given by <strong>$D4</strong>.</p>
+<p>The offsets used directly in this routine include:</p>
+<ul>
+<li><code>0x12</code> — player status (e.g. G or P or D)</li>
+<li><code>0x18</code> — most-significant digit (of three) of player health</li>
+<li><code>0x19</code> — lower two digits of player health</li>
+</ul>
+<p>Note that <strong>$1002</strong> uses <strong>$D4</strong> directly so it's not clear what the <code>LDX</code> is for. It's not actually clear why <strong>$1002</strong> is called here either as it will be called again before <strong>$FE</strong>/<strong>$FF</strong> are next accessed.</p>
+<pre><code>10F8    A6 D4       LDX $D4
+10FA    20 02 10    JSR $1002
+</code></pre>
+<p>Set the cursor row (<strong>$CF</strong>) to be the character number (the first character is display on row 1 and so on).</p>
+<pre><code>10FD    A5 D4       LDA $D4
+10FF    85 CF       STA $CF
+</code></pre>
+<p>Set the cursor column (<strong>$CE</strong>) to 0x18.</p>
+<pre><code>1101    A9 18       LDA #$18
+1103    85 CE       STA $CE
+</code></pre>
+<p>Display the character number using a routine that outputs a single digit in the accumulator.</p>
+<pre><code>1105    A5 D4       LDA $D4
+1107    20 8B 10    JSR $108B
+</code></pre>
+<p>Output the character '-'.</p>
+<pre><code>110A    A9 AD       LDA #$AD
+110C    20 A9 0F    JSR $0FA9
+</code></pre>
+<p>Call a subroutine to display the character's name.</p>
+<pre><code>110F    20 4A 10    JSR $104A
+</code></pre>
+<p>Move cursor to column 0x23 (for the player health)</p>
+<pre><code>1112    A9 23       LDA #$23
+1114    85 CE       STA $CE
+</code></pre>
+<p>Set up <strong>$FE</strong>/<strong>$FF</strong> to point to the right character data vector based on <strong>$D4</strong>.</p>
+<pre><code>1116    20 02 10    JSR $1002
+</code></pre>
+<p>Offset <code>0x18</code> into the character data vector is the most-significant digit (of three) of the character's health. We start by displaying that.</p>
+<pre><code>1119    A0 18       LDY #$18
+111B    B1 FE       LDA ($FE),Y
+111D    20 8B 10    JSR $108B
+</code></pre>
+<p>Offset <code>0x19</code> then contains the next two digits (one digit per nibble).</p>
+<pre><code>1120    A0 19       LDY #$19
+1122    B1 FE       LDA ($FE),Y
+1124    20 7C 10    JSR $107C
+</code></pre>
+<p>Offset <code>0x12</code> into the character data vector is the player status (G for good, P for poisoned, D for dead, etc). We display that at the cursor.</p>
+<pre><code>1127    A0 12       LDY #$12
+1129    B1 FE       LDA ($FE),Y
+112B    20 A9 0F    JSR $0FA9
+</code></pre>
+<p>We now make an unusual call to a subroutine that handles whether a key has been pressed, and puts it into a buffer if so. I presume this is done at various spots in the code just so we don't lose keypresses.</p>
+<pre><code>112E    20 0C 15    JSR $150C
+</code></pre>
+<p>We're done with this character, so let's decrement <strong>$D4</strong> (the number of the current character we're displaying). If we're not yet at zero, we have another character to do so we'll loop back.</p>
+<pre><code>1131    C6 D4       DEC $D4
+1133    D0 C3       BNE $10F8
+</code></pre>
+<h2 id="display-overall-party-attributes">Display Overall Party Attributes<a class="headerlink" href="#display-overall-party-attributes" title="Permanent link">&para;</a></h2>
+<p>First of all, set (X, Y) = (0x18, 0x0A) to use for cursor position (text column, text row)</p>
+<pre><code>1135    A2 18       LDX #$18
+1137    A0 0A       LDY #$0A
+</code></pre>
+<p>Overall party attributes are stored in a vector starting at <strong>$ED00</strong> with offsets:</p>
+<ul>
+<li><code>0x10</code> — first two digits of food</li>
+<li><code>0x11</code> — next two digits of food</li>
+<li><code>0x13</code> — first two digits of gold</li>
+<li><code>0x14</code> — next two digits of gold</li>
+</ul>
+<h3 id="display-food">Display Food<a class="headerlink" href="#display-food" title="Permanent link">&para;</a></h3>
+<p>Print "F:"</p>
+<pre><code>1139    20 81 0F    JSR $0F81
+113C    C6 BA 00             &quot;F:&quot;
+</code></pre>
+<p>Display first two digits of food. Each nibble is a decimal digit so <code>#$37</code> = decimal 37.</p>
+<pre><code>113F    A0 10       LDY #$10
+1141    B9 00 ED    LDA $ED00,Y
+1144    20 7C 10    JSR $107C
+</code></pre>
+<p>Display next two digits of food.</p>
+<pre><code>1147    A0 11       LDY #$11
+1149    B9 00 ED    LDA $ED00,Y
+114C    20 7C 10    JSR $107C
+</code></pre>
+<h3 id="display">Display ???<a class="headerlink" href="#display" title="Permanent link">&para;</a></h3>
+<p>Next display a space.</p>
+<pre><code>114F    A9 A0       LDA #$A0
+1151    20 A9 0F    JSR $0FA9
+</code></pre>
+<p>and whatever character is in <strong>$C6</strong>.</p>
+<pre><code>1154    A5 C6       LDA $C6
+1156    20 A9 0F    JSR $0FA9
+</code></pre>
+<h3 id="branch-for-gold-vs-ship">Branch For Gold vs Ship<a class="headerlink" href="#branch-for-gold-vs-ship" title="Permanent link">&para;</a></h3>
+<p>If the value in <strong>$0E</strong> is less than 0x14, we skip displaying gold and show ship strength instead (<code>BCC</code> after <code>CMP</code> branches on the accumlator being strictly less than the comparison operand).</p>
+<pre><code>1159    A5 0E       LDA $0E
+115B    C9 14       CMP #$14
+115D    90 1A       BCC $1179
+</code></pre>
+<h3 id="display-gold">Display Gold<a class="headerlink" href="#display-gold" title="Permanent link">&para;</a></h3>
+<p>Print " G:"</p>
+<pre><code>115F    20 85 0F    JSR $0F85
+1162    A0 C7 BA 00          &quot; G:&quot;
+</code></pre>
+<p>Display the first two digits of gold (party data vector [0x13]).</p>
+<pre><code>1166    A0 13       LDY #$13
+1168    B9 00 ED    LDA $ED00,Y
+116B    20 7C 10    JSR $107C
+</code></pre>
+<p>Display the next two digits of gold (party data vector [0x14]).</p>
+<pre><code>116E    A0 14       LDY #$14
+1170    B9 00 ED    LDA $ED00,Y
+1173    20 7C 10    JSR $107C
+</code></pre>
+<p>Skip displaying ship strength.</p>
+<pre><code>1176    4C 87 11    JMP $1187
+</code></pre>
+<h3 id="display-ship-strength">Display Ship Strength<a class="headerlink" href="#display-ship-strength" title="Permanent link">&para;</a></h3>
+<pre><code>1179    20 85 0F    JSR $0F85
+117C    A0 D3 C8 D0 BA 00    &quot; SHP:&quot;
+</code></pre>
+<p>Ship strength is a two-digit byte in <strong>$1B</strong>.</p>
+<pre><code>1182    A5 1B       LDA $1B
+1184    20 7C 10    JSR $107C
+</code></pre>
+<p>We restore the previous value for <strong>$D4</strong> we'd put on the stack.</p>
+<pre><code>1187    68          PLA
+1188    85 D4       STA $D4
+</code></pre>
+<p>Finally we restore the saved cursor and return. This is a jump to tail-optimise. The <code>RTS</code> from this jumped-to routine will act as the return from this routine.</p>
+<pre><code>118A    4C 6E 12    JMP $126E
+</code></pre>
+<h2 id="other-sub-routines-used">Other Sub-Routines Used<a class="headerlink" href="#other-sub-routines-used" title="Permanent link">&para;</a></h2>
+<p><strong>$0F81</strong> — set the current cursor location to the X, Y index registers then display the following null-terminated string (as in <strong>$0F85</strong>)</p>
+<p><strong>$0F85</strong> — display the following null-terminated string at the current cursor location</p>
+<p><strong>$0FA9</strong> — display the single character in the accumulator at the current cursor location</p>
+<p><strong>$1002</strong> — set up <strong>$FE</strong>/<strong>$FF</strong> to point to the right character data vector based on <strong>$D4</strong></p>
+<p><strong>$104A</strong> — display name of character in slot <strong>$D4</strong></p>
+<p><strong>$107C</strong> — display a decimal-encoded byte (one decimal digit per nibble) in the accumulator at the current cursor location</p>
+<p><strong>$108B</strong> — display a single digit in the accumulator at the current cursor location</p>
+<p><strong>$1263</strong> — persist the current cursor location</p>
+<p><strong>$126E</strong> — restore the saved cursor location</p>
+<p><strong>$150C</strong> — process and buffer any keypress</p>
+<h2 id="zero-page-locations-used">Zero Page Locations Used<a class="headerlink" href="#zero-page-locations-used" title="Permanent link">&para;</a></h2>
+<p><strong>$0E</strong> — if &lt; 0x14, we're not on a ship</p>
+<p><strong>$0F</strong> — party size</p>
+<p><strong>$1B</strong> — ship strength</p>
+<p><strong>$C6</strong> — ???</p>
+<p><strong>$CE</strong> — cursor location (column)</p>
+<p><strong>$CF</strong> — cursor location (row)</p>
+<p><strong>$D4</strong> — variable used for iteration over character number</p>
+<h2 id="what-calls-this">What Calls This<a class="headerlink" href="#what-calls-this" title="Permanent link">&para;</a></h2>
+<p>Many places in <strong>ULT4</strong>, three in <strong>LORD</strong> and one in <strong>SAVE</strong>.</p>
+</article>
+
+    </main>
+    <footer>
+      <p>Analysis and Commentary by James Tauber (Yret, UDIC Ephesian Dragon)</p>
+      <p>Follow <a href="https://twitter.com/jtauber">@jtauber</a> on Twitter and <a href="https://github.com/jtauber">GitHub</a></p>
+    </footer>
+    <script>var SITE_ROOT = "/";</script>
+    <script src="/search.js"></script>
+  </body>
+</html>

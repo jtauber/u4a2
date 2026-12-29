@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="format-detection" content="telephone=no">
+    <title>Combat | U4A2</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body class="base">
+    <aside>
+      <hgroup>
+        <h2><a href="/">
+          <div class="site-title">U4A2</div>
+          <div class="site-subtitle">Ultima IV for Apple ][</div>
+        </a></h2>
+      </hgroup>
+
+      <nav id="nav-tree">
+        
+          
+            <a href="/" class="nav-item">Home</a>
+          
+        
+          
+            <details open>
+              <summary><a href="/DISK_01/">DISK 1</a></summary>
+              <div class="nav-children">
+                
+                  
+                    <a href="/DISK_01/ANIM/" class="nav-item">ANIM</a>
+                  
+                
+                  
+                    <a href="/DISK_01/BGND/" class="nav-item">BGND</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_01/BOOT/">BOOT</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/BOOT/full_listing/" class="nav-item">BOOT full listing</a>
+                        
+                          <a href="/DISK_01/BOOT/01_BOOT_609D/" class="nav-item">Animate "Lord British" Signature</a>
+                        
+                          <a href="/DISK_01/BOOT/01_BOOT_6246/" class="nav-item">Wait For Specified Amount Unless There's Been A Keypress</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_01/DISK/" class="nav-item">DISK</a>
+                  
+                
+                  
+                    <a href="/DISK_01/HTXT/" class="nav-item">HTXT</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_01/INIT/">INIT</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/INIT/full_listing/" class="nav-item">INIT full listing</a>
+                        
+                          <a href="/DISK_01/INIT/01_INIT_416C/" class="nav-item">Print Following Null-Terminated String</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_01/NEWGAME/">NEWGAME</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/NEWGAME/full_listing/" class="nav-item">NEWGAME full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_01/NRST/" class="nav-item">NRST</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_01/SEL/">SEL</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/SEL/full_listing/" class="nav-item">SEL full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_01/SHP_/" class="nav-item">SHP_</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_01/SUBS/">SUBS</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/SUBS/full_listing/" class="nav-item">SUBS full listing</a>
+                        
+                          <a href="/DISK_01/SUBS/01_SUBS_0842/" class="nav-item">Request Disk Switch</a>
+                        
+                          <a href="/DISK_01/SUBS/01_SUBS_0845/" class="nav-item">Display Player Stats</a>
+                        
+                          <a href="/DISK_01/SUBS/01_SUBS_0872/" class="nav-item">Display Direction Faced and Level in Dungeon</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_01/TBLS/" class="nav-item">TBLS</a>
+                  
+                
+                  
+                    <details open>
+                      <summary><a href="/DISK_01/ULT4/">ULT4</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_01/ULT4/full_listing/" class="nav-item">ULT4 full listing</a>
+                        
+                          <a href="/DISK_01/ULT4/01_ULT4_6FB0/" class="nav-item active">Combat</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+              </div>
+            </details>
+          
+        
+          
+            <details>
+              <summary><a href="/DISK_02/">DISK 2</a></summary>
+              <div class="nav-children">
+                
+                  
+                    <a href="/DISK_02/CAMP/" class="nav-item">CAMP</a>
+                  
+                
+                  
+                    <a href="/DISK_02/CON_/" class="nav-item">CON_</a>
+                  
+                
+                  
+                    <a href="/DISK_02/DISK/" class="nav-item">DISK</a>
+                  
+                
+                  
+                    <a href="/DISK_02/HELP/" class="nav-item">HELP</a>
+                  
+                
+                  
+                    <a href="/DISK_02/HOLE/" class="nav-item">HOLE</a>
+                  
+                
+                  
+                    <a href="/DISK_02/LIST/" class="nav-item">LIST</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_02/LORD/">LORD</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_02/LORD/full_listing/" class="nav-item">LORD full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_02/MIX/" class="nav-item">MIX</a>
+                  
+                
+                  
+                    <a href="/DISK_02/MUSB/" class="nav-item">MUSB</a>
+                  
+                
+                  
+                    <a href="/DISK_02/MUSO/" class="nav-item">MUSO</a>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_02/PRTY/">PRTY</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_02/PRTY/full_listing/" class="nav-item">PRTY full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_02/ROST/">ROST</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_02/ROST/full_listing/" class="nav-item">ROST full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <details>
+                      <summary><a href="/DISK_02/SAVE/">SAVE</a></summary>
+                      <div class="nav-children">
+                        
+                          <a href="/DISK_02/SAVE/full_listing/" class="nav-item">SAVE full listing</a>
+                        
+                      </div>
+                    </details>
+                  
+                
+                  
+                    <a href="/DISK_02/SEAR/" class="nav-item">SEAR</a>
+                  
+                
+                  
+                    <a href="/DISK_02/SHRI/" class="nav-item">SHRI</a>
+                  
+                
+                  
+                    <a href="/DISK_02/SHRN/" class="nav-item">SHRN</a>
+                  
+                
+                  
+                    <a href="/DISK_02/TLST/" class="nav-item">TLST</a>
+                  
+                
+                  
+                    <a href="/DISK_02/TMAP/" class="nav-item">TMAP</a>
+                  
+                
+                  
+                    <a href="/DISK_02/USE/" class="nav-item">USE</a>
+                  
+                
+              </div>
+            </details>
+          
+        
+          
+            <a href="/DISK_03/" class="nav-item">DISK 3</a>
+          
+        
+          
+            <a href="/DISK_04/" class="nav-item">DISK 4</a>
+          
+        
+          
+            <a href="/zeropage/" class="nav-item">Zero Page Notes</a>
+          
+        
+      </nav>
+
+      <div class="search-box">
+        <input type="text" id="search" placeholder="Search… ( / )" autocomplete="off">
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+    </aside>
+    <main>
+      
+        <nav class="breadcrumbs">
+          
+            
+              <a href="/DISK_01/">DISK 1</a> &gt;
+            
+          
+            
+              <a href="/DISK_01/ULT4/">ULT4</a> &gt;
+            
+          
+            
+              <span>Combat</span>
+            
+          
+        </nav>
+      
+      
+<article>
+  
+    <nav class="toc">
+      <h2>Table of contents</h2>
+      <div class="toc"><span class="toctitle">Table of contents</span><ul>
+<li><a href="#combat">Combat</a><ul>
+<li><a href="#table-of-contents">Table of contents</a></li>
+<li><a href="#initialize">Initialize</a></li>
+<li><a href="#work-out-which-combat-map-to-load">Work Out Which Combat Map to Load</a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+    </nav>
+  
+  <h1 id="combat">Combat<a class="headerlink" href="#combat" title="Permanent link">&para;</a></h1>
+<p>{: .no_toc }</p>
+<h2 id="table-of-contents">Table of contents<a class="headerlink" href="#table-of-contents" title="Permanent link">&para;</a></h2>
+<p>{: .no_toc .text-delta }</p>
+<ol>
+<li>TOC
+{:toc}</li>
+</ol>
+<h2 id="initialize">Initialize<a class="headerlink" href="#initialize" title="Permanent link">&para;</a></h2>
+<p>Print <code>**** COMBAT ****</code></p>
+<pre><code>6FB0    20 21 08    JSR $0821       ; PRINT
+
+6FB3    8D 8D                                                   ^M^M
+6FB5    AA AA AA AA A0 C3 CF CD C2 C1 D4 A0 AA AA AA AA         **** COMBAT ****
+6FC5    8D 8D 00                                                ^M^M^@
+</code></pre>
+<p>Store the value of $C0 in $E6 (we'll come back later to work out what these are)</p>
+<pre><code>6FC8    A5 C0       LDA $C0
+6FCA    85 E6       STA $E6
+</code></pre>
+<p>Zero out the $EFXX page (the onscreen map?)</p>
+<pre><code>6FCC    A2 00       LDX #$00
+6FCE    8A          TXA
+
+6FCF    9D 00 EF    STA $EF00,X
+6FD2    CA          DEX
+6FD3    D0 FA       BNE $6FCF
+</code></pre>
+<h2 id="work-out-which-combat-map-to-load">Work Out Which Combat Map to Load<a class="headerlink" href="#work-out-which-combat-map-to-load" title="Permanent link">&para;</a></h2>
+<p>if $0E &gt;= 0x14 and $C8 is NOT a ship (0x10 - 0x13), go to $7004</p>
+<p>otherwise continue</p>
+<pre><code>6FD5    A5 0E       LDA $0E
+6FD7    C9 14       CMP #$14
+6FD9    90 0A       BCC $6FE5
+
+6FDB    A5 C8       LDA $C8
+6FDD    C9 14       CMP #$14
+6FDF    B0 23       BCS $7004
+
+6FE1    C9 10       CMP #$10
+6FE3    90 1F       BCC $7004
+</code></pre>
+<p>So, $0E is less than 0x14 OR $C8 is a ship.</p>
+<p>If $C0 == 0x80, set $E6 to be 0xC8 and load combat map CONT (two ships)</p>
+<p>otherwise continue</p>
+<pre><code>6FE5    A5 C0       LDA $C0
+6FE7    C9 80       CMP #$80
+6FE9    D0 09       BNE $6FF4
+
+6FEB    A9 C8       LDA #$C8
+6FED    85 E6       STA $E6
+6FEF    A9 D4       LDA #$D4        ; 'T'
+6FF1    4C 6D 70    JMP $706D
+</code></pre>
+<p>($0E is less than 0x14 OR $C8 is a ship) ($C0 is NOT 0x80)</p>
+<p>If $C3 is less than 0x03 (i.e. it's water), load combat map CONP (ship at sea)</p>
+<p>otherwise load combat map CONE (ship with land to north).</p>
+<pre><code>6FF4    A5 C3       LDA $C3
+6FF6    C9 03       CMP #$03
+6FF8    90 05       BCC $6FFF
+
+6FFA    A9 C5       LDA #$C5        ; 'E'
+6FFC    4C 6D 70    JMP $706D
+
+6FFF    A9 D0       LDA #$D0        ; 'P'
+7001    4C 6D 70    JMP $706D
+</code></pre>
+<p>We get to $7004 if $0E &gt;= 0x14 and $C8 is NOT a ship (0x10 - 0x13).</p>
+<p>If $C0 is 0x80, set $E6 to 0xC8 and load combat map CONI (ship with land to south)
+otherwise (if $C0 is NOT 0x80) if $C3 is less than 0x03 (i.e. it's water), load combat map CONO (coastal)
+otherwise ($C3 is NOT water) go to next section and choose map based on $C8.</p>
+<pre><code>7004    A5 C0       LDA $C0
+7006    C9 80       CMP #$80
+7008    D0 09       BNE $7013
+
+700A    A9 C8       LDA #$C8
+700C    85 E6       STA $E6
+700E    A9 C9       LDA #$C9        ; 'I'
+7010    4C 6D 70    JMP $706D
+
+7013    A5 C3       LDA $C3
+7015    C9 03       CMP #$03
+7017    B0 05       BCS $701E
+
+7019    A9 CF       LDA #$CF        ; 'O'
+701B    4C 6D 70    JMP $706D
+</code></pre>
+<p>To summarize the above</p>
+<table>
+<thead>
+<tr>
+<th>$0E &lt; 0x14 OR $C8 is a ship</th>
+<th>$C0 == 0x80</th>
+<th>$C3 &lt; 0x03</th>
+<th>CON_</th>
+<th>map</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>y</td>
+<td>y</td>
+<td></td>
+<td>T</td>
+<td>two ships</td>
+</tr>
+<tr>
+<td>y</td>
+<td>n</td>
+<td>y</td>
+<td>P</td>
+<td>ship at sea</td>
+</tr>
+<tr>
+<td>y</td>
+<td>n</td>
+<td>n</td>
+<td>E</td>
+<td>ship with land to north</td>
+</tr>
+<tr>
+<td>n</td>
+<td>y</td>
+<td></td>
+<td>I</td>
+<td>ship with land to south</td>
+</tr>
+<tr>
+<td>n</td>
+<td>n</td>
+<td>y</td>
+<td>O</td>
+<td>coastal</td>
+</tr>
+<tr>
+<td>n</td>
+<td>n</td>
+<td>n</td>
+<td></td>
+<td>see next table</td>
+</tr>
+</tbody>
+</table>
+<p>Choose map based on value in $C8</p>
+<table>
+<thead>
+<tr>
+<th>$C8</th>
+<th>tile</th>
+<th>CON_</th>
+<th>map</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x03</td>
+<td>swamp</td>
+<td>S</td>
+<td>swamp</td>
+</tr>
+<tr>
+<td>0x05</td>
+<td>light forest</td>
+<td>B</td>
+<td>grass 1</td>
+</tr>
+<tr>
+<td>0x06</td>
+<td>heavy forest</td>
+<td>F</td>
+<td>forest</td>
+</tr>
+<tr>
+<td>0x07</td>
+<td>hills</td>
+<td>H</td>
+<td>hills</td>
+</tr>
+<tr>
+<td>0x16</td>
+<td>cobblestone</td>
+<td>D</td>
+<td>cobblestone</td>
+</tr>
+<tr>
+<td>0x3E</td>
+<td>brick paving</td>
+<td>C</td>
+<td>brick</td>
+</tr>
+<tr>
+<td>0x17</td>
+<td>bridge 1</td>
+<td>R</td>
+<td>bridge</td>
+</tr>
+<tr>
+<td>0x19</td>
+<td>bridge 2</td>
+<td>R</td>
+<td>bridge</td>
+</tr>
+<tr>
+<td>0x1A</td>
+<td>bridge 3</td>
+<td>R</td>
+<td>bridge</td>
+</tr>
+<tr>
+<td>0x3F</td>
+<td>bridge 4</td>
+<td>R</td>
+<td>bridge</td>
+</tr>
+<tr>
+<td></td>
+<td>otherwise</td>
+<td>G</td>
+<td>grass 2</td>
+</tr>
+</tbody>
+</table>
+<pre><code>701E    A5 C8       LDA $C8
+
+7020    C9 03       CMP #$03        ; if == 0x03
+7022    D0 05       BNE $7029
+7024    A9 D3       LDA #$D3        ; 'S'
+7026    4C 6D 70    JMP $706D
+
+7029    C9 05       CMP #$05        ; if == 0x05
+702B    D0 05       BNE $7032
+702D    A9 C2       LDA #$C2        ; 'B'
+702F    4C 6D 70    JMP $706D
+
+7032    C9 06       CMP #$06        ; if == 0x06
+7034    D0 05       BNE $703B
+7036    A9 C6       LDA #$C6        ; 'F'
+7038    4C 6D 70    JMP $706D
+
+703B    C9 07       CMP #$07        ; if == 0x07
+703D    D0 05       BNE $7044
+703F    A9 C8       LDA #$C8        ; 'H'
+7041    4C 6D 70    JMP $706D
+
+7044    C9 16       CMP #$16        ; if == 0x16
+7046    D0 05       BNE $704D
+7048    A9 C4       LDA #$C4        ; 'D'
+704A    4C 6D 70    JMP $706D
+
+704D    C9 3E       CMP #$3E        ; if == 0x3E
+704F    D0 05       BNE $7056       ;
+7051    A9 C3       LDA #$C3        ; 'C'
+7053    4C 6D 70    JMP $706D
+
+7056    C9 17       CMP #$17        ; if == 0x17
+7058    F0 0C       BEQ $7066
+705A    C9 19       CMP #$19        ; if == 0x19
+705C    F0 08       BEQ $7066
+705E    C9 1A       CMP #$1A        ; if == 0x1A
+7060    F0 04       BEQ $7066
+7062    C9 3F       CMP #$3F        ; if == 0x3F
+7064    D0 05       BNE $706B
+
+7066    A9 D2       LDA #$D2        ; 'R'
+7068    4C 6D 70    JMP $706D
+
+706B    A9 C7       LDA #$C7        ; otherwise 'G'
+</code></pre>
+</article>
+
+    </main>
+    <footer>
+      <p>Analysis and Commentary by James Tauber (Yret, UDIC Ephesian Dragon)</p>
+      <p>Follow <a href="https://twitter.com/jtauber">@jtauber</a> on Twitter and <a href="https://github.com/jtauber">GitHub</a></p>
+    </footer>
+    <script>var SITE_ROOT = "/";</script>
+    <script src="/search.js"></script>
+  </body>
+</html>

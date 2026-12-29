@@ -1,0 +1,373 @@
+/* U4A2 Ryland Site - Dark Theme */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-color: #1b1b1b;
+  --sidebar-bg: #252525;
+  --text-color: #e0e0e0;
+  --text-muted: #a0a0a0;
+  --link-color: #6db3f2;
+  --link-hover: #8cc4f5;
+  --border-color: #404040;
+  --code-bg: #2d2d2d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Layout */
+body {
+  display: flex;
+  min-height: 100vh;
+}
+
+aside {
+  width: 280px;
+  min-width: 280px;
+  background: var(--sidebar-bg);
+  padding: 1.5rem;
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+main {
+  flex: 1;
+  padding: 2rem 3rem;
+  max-width: 900px;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 280px;
+  right: 0;
+  padding: 0.75rem 3rem;
+  background: var(--sidebar-bg);
+  border-top: 1px solid var(--border-color);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
+
+footer a {
+  color: var(--link-color);
+}
+
+/* Site Header */
+hgroup {
+  margin-bottom: 1.5rem;
+}
+
+hgroup h2 {
+  margin: 0;
+}
+
+hgroup a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.site-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.site-subtitle {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+/* Navigation */
+nav#nav-tree {
+  flex: 1;
+  margin-bottom: 1rem;
+}
+
+nav#nav-tree details {
+  margin: 0.25rem 0;
+}
+
+nav#nav-tree summary {
+  cursor: pointer;
+  padding: 0.25rem 0;
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+nav#nav-tree summary::-webkit-details-marker {
+  display: none;
+}
+
+nav#nav-tree summary::before {
+  content: "▶";
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-right: 0.5rem;
+  transition: transform 0.15s;
+}
+
+nav#nav-tree details[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+nav#nav-tree summary a,
+nav#nav-tree .nav-item {
+  color: var(--text-color);
+  text-decoration: none;
+  display: block;
+  padding: 0.25rem 0;
+  border-radius: 3px;
+}
+
+nav#nav-tree summary a:hover,
+nav#nav-tree .nav-item:hover {
+  color: var(--link-hover);
+}
+
+nav#nav-tree .nav-item.active {
+  color: var(--link-color);
+  font-weight: 500;
+}
+
+.nav-children {
+  padding-left: 1.25rem;
+}
+
+/* Search */
+.search-box {
+  position: relative;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.search-box input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  color: var(--text-color);
+  font-size: 0.9rem;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: var(--link-color);
+}
+
+.search-results {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  background: var(--sidebar-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 0.5rem;
+}
+
+.search-results a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.search-results a:hover {
+  background: var(--bg-color);
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.breadcrumbs a {
+  color: var(--link-color);
+}
+
+.breadcrumbs a:hover {
+  color: var(--link-hover);
+}
+
+/* Content */
+article h1 {
+  margin-top: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+article h2 {
+  margin-top: 2rem;
+}
+
+article h3 {
+  margin-top: 1.5rem;
+}
+
+article a {
+  color: var(--link-color);
+}
+
+article a:hover {
+  color: var(--link-hover);
+}
+
+/* Code blocks */
+pre {
+  background: var(--code-bg);
+  padding: 1rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-family: "SF Mono", "Monaco", "Inconsolata", "Fira Mono", "Droid Sans Mono", "Source Code Pro", monospace;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+code {
+  font-family: "SF Mono", "Monaco", "Inconsolata", "Fira Mono", "Droid Sans Mono", "Source Code Pro", monospace;
+  font-size: 0.875em;
+  background: var(--code-bg);
+  padding: 0.15em 0.3em;
+  border-radius: 3px;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+}
+
+th, td {
+  border: 1px solid var(--border-color);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+th {
+  background: var(--code-bg);
+}
+
+/* TOC */
+.toc {
+  background: var(--code-bg);
+  padding: 1rem 1.5rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+}
+
+.toc h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+}
+
+.toc ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.toc li {
+  margin: 0.25rem 0;
+}
+
+/* Child list */
+.child-list {
+  list-style: none;
+  padding: 0;
+}
+
+.child-list li {
+  margin: 0.5rem 0;
+}
+
+.child-list a {
+  display: block;
+  padding: 0.5rem 1rem;
+  background: var(--code-bg);
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.child-list a:hover {
+  background: var(--sidebar-bg);
+}
+
+/* Images */
+article img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  aside {
+    width: 240px;
+    min-width: 240px;
+  }
+
+  main {
+    padding: 1.5rem 2rem;
+  }
+
+  footer {
+    left: 240px;
+    padding: 0.75rem 2rem;
+  }
+}
+
+@media (max-width: 700px) {
+  body {
+    flex-direction: column;
+  }
+
+  aside {
+    width: 100%;
+    min-width: 100%;
+    height: auto;
+    position: relative;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  footer {
+    position: relative;
+    left: 0;
+  }
+}

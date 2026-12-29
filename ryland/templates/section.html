@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block page_title %}{{ title }}{% endblock %}
+{% block content %}
+<article>
+  {{ content }}
+  {% if children %}
+    <h2>Sub-pages</h2>
+    <ul class="child-list">
+      {% for child in children %}
+        <li><a href="{{ calc_url(child.url + '/') }}">{{ child.title }}</a></li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</article>
+{% endblock %}

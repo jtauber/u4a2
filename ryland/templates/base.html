@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="format-detection" content="telephone=no">
+    <title>{% block title %}{% block page_title %}{% endblock %} | U4A2{% endblock %}</title>
+    <link rel="stylesheet" href="{{ calc_url('style.css') }}">
+  </head>
+  <body class="{% block body_class %}base{% endblock %}">
+    <aside>
+      <hgroup>
+        <h2><a href="{{ calc_url('') }}">
+          <div class="site-title">U4A2</div>
+          <div class="site-subtitle">Ultima IV for Apple ][</div>
+        </a></h2>
+      </hgroup>
+
+      <nav id="nav-tree">
+        {% for item in nav_tree %}
+          {% if item.children %}
+            <details{% if item.is_active or item.has_active_child %} open{% endif %}>
+              <summary><a href="{{ calc_url(item.url + '/') if item.url else calc_url('') }}">{{ item.title }}</a></summary>
+              <div class="nav-children">
+                {% for child in item.children %}
+                  {% if child.children %}
+                    <details{% if child.is_active or child.has_active_child %} open{% endif %}>
+                      <summary><a href="{{ calc_url(child.url + '/') }}">{{ child.title }}</a></summary>
+                      <div class="nav-children">
+                        {% for grandchild in child.children %}
+                          <a href="{{ calc_url(grandchild.url + '/') }}" class="nav-item{% if grandchild.is_active %} active{% endif %}">{{ grandchild.title }}</a>
+                        {% endfor %}
+                      </div>
+                    </details>
+                  {% else %}
+                    <a href="{{ calc_url(child.url + '/') }}" class="nav-item{% if child.is_active %} active{% endif %}">{{ child.title }}</a>
+                  {% endif %}
+                {% endfor %}
+              </div>
+            </details>
+          {% else %}
+            <a href="{{ calc_url(item.url + '/') if item.url else calc_url('') }}" class="nav-item{% if item.is_active %} active{% endif %}">{{ item.title }}</a>
+          {% endif %}
+        {% endfor %}
+      </nav>
+
+      <div class="search-box">
+        <input type="text" id="search" placeholder="Search… ( / )" autocomplete="off">
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+    </aside>
+    <main>
+      {% if breadcrumbs %}
+        <nav class="breadcrumbs">
+          {% for crumb in breadcrumbs %}
+            {% if not loop.last %}
+              <a href="{{ calc_url(crumb.url + '/') if crumb.url else calc_url('') }}">{{ crumb.title }}</a> &gt;
+            {% else %}
+              <span>{{ crumb.title }}</span>
+            {% endif %}
+          {% endfor %}
+        </nav>
+      {% endif %}
+      {% block content %}{% endblock %}
+    </main>
+    <footer>
+      <p>Analysis and Commentary by James Tauber (Yret, UDIC Ephesian Dragon)</p>
+      <p>Follow <a href="https://twitter.com/jtauber">@jtauber</a> on Twitter and <a href="https://github.com/jtauber">GitHub</a></p>
+    </footer>
+    <script>var SITE_ROOT = "{{ calc_url('') }}";</script>
+    <script src="{{ calc_url('search.js') }}"></script>
+  </body>
+</html>

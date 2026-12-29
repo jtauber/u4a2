@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block page_title %}{{ title }}{% endblock %}
+{% block content %}
+<article>
+  {% if toc %}
+    <nav class="toc">
+      <h2>Table of contents</h2>
+      {{ toc }}
+    </nav>
+  {% endif %}
+  {{ content }}
+</article>
+{% endblock %}
